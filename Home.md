@@ -35,7 +35,7 @@ A beautiful and modern Android weather application built with Kotlin and Jetpack
 
 - Android Studio Giraffe (2022.3.1) or higher
 - Android SDK 34
-- Java 17
+- Java 8
 
 ### Installation
 
