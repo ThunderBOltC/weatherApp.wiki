@@ -7,12 +7,9 @@ A beautiful and modern Android weather application built with Kotlin and Jetpack
 - 🔍 Search weather by city name
 - 📱 Modern Material Design 3 UI
 - 🌡️ Current temperature and conditions
-- 💨 Wind speed and direction
 - 💧 Humidity percentage
 - 📊 Atmospheric pressure
-- 🌅 Sunrise/sunset times
-- 📍 Location-based weather (coming soon)
-- 🌙 Dark/Light theme support
+
 
 ## 🛠️ Built With
 
